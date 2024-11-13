@@ -129,45 +129,49 @@
             background-color: gainsboro;
             padding: 20px 0px;
         }
-        
+
         ul {
             display: flex;
             justify-content: space-evenly;
             list-style: none;
         }
-        
+
         ul li {
             font-size: 20px;
             cursor: pointer;
         }
-        ul li a{
+
+        ul li a {
             display: block;
             padding: 5px;
             color: black;
             text-decoration: none;
         }
-        
+
         ul li a:hover {
             color: #ff4f81;
         }
-        
-        .downMenyu{
+
+        .downMenyu {
             position: absolute;
             z-index: 3;
             background-color: #F190B7;
             display: none;
         }
-        .downMenyu a{
+
+        .downMenyu a {
             display: block;
             color: white;
             padding: 10px;
             font-size: initial;
             border: 1px solid #b6b6b6;
         }
-        .downMenyu a:hover{
+
+        .downMenyu a:hover {
             color: black;
         }
-        .dropMenyu:hover .downMenyu{
+
+        .dropMenyu:hover .downMenyu {
             display: block;
         }
 
@@ -276,23 +280,25 @@
             width: 80%;
             margin: auto;
         }
-        
+
         .contBox h1 {
             font-size: 40px;
             margin: 30px;
         }
-        
+
         .contBox h2 {
             margin-top: 50px;
         }
-        
+
         .contBox p {
             font-size: 20px;
         }
-        .contBox .uslugi{
+
+        .contBox .uslugi {
             margin-top: 30px;
         }
-        .contBox .uslugi a{
+
+        .contBox .uslugi a {
             text-decoration: none;
             width: 250px;
             margin-top: 10px;
@@ -300,7 +306,25 @@
             background-color: #ff4f81;
             display: block;
             padding: 10px;
-            
+
+        }
+
+        .col {
+            display: flex;
+            gap: 15px;
+        }
+
+        .contBox .col_1 {
+            width: 50%;
+        }
+
+        .contBox .col_2 {
+            width: 50%;
+
+        }
+
+        .contBox .col_1 img {
+            width: 100%;
         }
 
         /* ****************************************************** footer ************************************************** */
@@ -467,6 +491,11 @@
         /* NoutBook (L mini) */
         @media screen and (max-width: 1235px) {
 
+            /*** content ***/
+            .contBox {
+                width: 90%;
+            }
+
             /*** footer ***/
             footer {
                 gap: 40px;
@@ -543,6 +572,11 @@
             /*** Menyu ***/
             ul li {
                 font-size: 2vw;
+            }
+
+            /*** Content ***/
+            .contBox .col_2 p {
+                font-size: 18px;
             }
 
             /*** footer ***/
@@ -667,8 +701,20 @@
                 width: 90%;
             }
 
-            .contBox p {
-                font-size: 20px;
+            .contBox .col {
+                flex-wrap: wrap;
+            }
+
+            .contBox .col .col_1 {
+                width: 100%;
+            }
+
+            .contBox .col .col_2 {
+                width: 100%;
+            }
+
+            .contBox .col .col_2 p {
+                font-size: 18px;
             }
 
             /*** footer ***/
@@ -766,13 +812,14 @@
 
             /*** content ***/
             .contBox h1 {
-                font-size: 30px;
+                font-size: 25px;
             }
 
-            .contBox p {
-                font-size: 18px;
+            .contBox .col .col_2 p {
+                font-size: 15px;
             }
-            .contBox .uslugi a{
+
+            .contBox .uslugi a {
                 width: 100%;
             }
 
@@ -985,7 +1032,7 @@
             <ul>
                 <li><a href="index.html">Главная</a></li>
                 <li><a href="about.html">О компании</a></li>
-                <li class="dropMenyu"><a style="color: #ff4f81;" href="uslugi.html">Услуги</a>
+                <li class="dropMenyu"><a href="uslugi.html">Услуги</a>
                     <div class="downMenyu">
                         <a href="trans.html">Транспортные услуги</a>
                         <a href="tamojni.html">Таможенное оформление</a>
@@ -995,7 +1042,7 @@
                         <a href="upakovka.html">Упаковка грузов</a>
                     </div>
                 </li>
-                <li><a href="">Грузоперевозки</a></li>
+                <li><a href="perevozki.html" style="color: #ff4f81;">Грузоперевозки</a></li>
                 <li><a href="">Тарифы</a></li>
                 <li><a href="">Контакты</a></li>
             </ul>
@@ -1025,70 +1072,34 @@
         </div>
         <div class="content">
             <div class="contBox">
-                <h1>Услуги</h1>
-                <div>
-                    <h2>1. Международные перевозки</h2>
-                    <p>
-                        Мы предоставляем услуги международной логистики, включая автомобильные, железнодорожные, морские
-                        и авиаперевозки. Обеспечиваем оптимальные маршруты и гарантируем своевременную доставку грузов в
-                        любую точку мира.
-                    </p>
+                <h1>Авиаперевозки</h1>
+                <div class="col">
+                    <div class="col_1">
+                        <img src="../img/avia.png" alt="Error">
+                    </div>
+                    <div class="col_2">
+                        <h3>Ваш груз — выше облаков</h3>
+                        <p>
+                            Скорость, свобода и надёжность в каждом взлёте! Наши авиаперевозки — это услуга, которая
+                            поднимает ваш груз на крыльях и доставляет его в любую точку мира за минимальное время.
+                            Когда каждый час имеет значение, мы предлагаем решение, где расстояния сжимаются, а ваш груз
+                            буквально парит над границами.
+                        </p>
+                        <br>
+                        <p>
+                            Мы работаем с проверенными авиакомпаниями и предлагаем полное сопровождение на всех этапах —
+                            от планирования маршрута и таможенного оформления до контроля и отслеживания полёта.
+                            Авиаперевозки идеально подходят для срочных и ценных грузов, ведь с нами ваш товар движется
+                            не просто быстро, а как по воздуху — прямо к месту назначения, с соблюдением всех требований
+                            и на высоте!
+                        </p>
+                    </div>
                 </div>
-                <div>
-                    <h2>2. Таможенное оформление</h2>
-                    <p>
-                        Наши специалисты помогают с таможенным оформлением грузов, минимизируя задержки и обеспечивая
-                        соответствие всем международным требованиям.
-                    </p>
-                </div>
-                <div>
-                    <h2>3. Складские услуги</h2>
-                    <p>
-                        Мы предлагаем безопасные складские помещения для временного хранения вашего груза. У нас есть
-                        современные условия для хранения разных видов товаров.
-                    </p>
-                </div>
-                <div>
-                    <h2>4. Консолидация и распределение</h2>
-                    <p>
-                        Услуги консолидации помогают уменьшить затраты на доставку, собирая грузы от разных
-                        отправителей. Мы организуем эффективное распределение груза, подстраиваясь под индивидуальные
-                        запросы клиентов.
-                    </p>
-                </div>
-                <div>
-                    <h2>5. Экспедирование грузов</h2>
-                    <p>
-                        Наши опытные экспедиторы контролируют перемещение грузов на каждом этапе, обеспечивая их
-                        сохранность и своевременную доставку.
-                    </p>
-                </div>
-                <div>
-                    <h2>6. Логистическое консультирование</h2>
-                    <p>
-                        Мы разрабатываем персонализированные логистические решения, которые помогут сократить расходы,
-                        улучшить контроль и оптимизировать процесс доставки.
-                    </p>
-                </div>
-                <div>
-                    <h2>7. Специальные решения для различных отраслей</h2>
-                    <p>
-                        Предлагаем адаптированные услуги для разных видов бизнеса – от фармацевтики и электроники до
-                        тяжёлой промышленности и розничной торговли.
-                    </p>
-                </div>
-                <br><br>
-                <p>
-                    Если у вас есть какие-то особые запросы или вопросы, наши специалисты всегда готовы предоставить
-                    полную информацию о возможностях и преимуществах наших услуг.
-                </p>
                 <div class="uslugi">
-                    <a href="trans.html">Транспортные услуги</a>
-                    <a href="tamojni.html">Таможенное оформление</a>
-                    <a href="marshrut.html">Согласование маршрута</a>
-                    <a href="straxovka.html">Страхование грузов</a>
-                    <a href="sklad.html">Хранение грузов</a>
-                    <a href="upakovka.html">Упаковка грузов</a>
+                    <a href="avto.html">Автомобильные перевозки</a>
+                    <a href="poiz.html">Железнодорожные перевозки</a>
+                    <a href="kruiz.html">Морские перевозки</a>
+                    <a href="container.html">Контейнерные перевозки</a>
                 </div>
             </div>
         </div>
