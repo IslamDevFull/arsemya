@@ -113,6 +113,34 @@ body {
     color: white;
     border: 2px solid #ff4f81;
 }
+.lang{
+    /* border: 1px solid red; */
+    width: 50px;
+}
+.lang img{
+    width: 100%;
+}
+.lang .langDown{
+    background-color: #ff4f81;
+    z-index: 5;
+    position: absolute;
+    /* border: 1px solid blue; */
+    padding: 5px 0px;
+    display: none;
+}
+.lang .langDown a{
+    text-align: center;
+    padding: 5px;
+    display: block;
+    color: white;
+    cursor: pointer;
+}
+.lang .langDown a:hover{
+    color: black;
+}
+.lang:hover .langDown{
+    display: block;
+}
 
 /* ****************************************************** Menyu ************************************************** */
 .menyu {
@@ -144,7 +172,7 @@ ul li a:hover {
 .downMenyu{
     position: absolute;
     z-index: 3;
-    background-color: #F190B7;
+    background-color: #ff4f81;
     display: none;
 }
 .downMenyu a{
@@ -158,6 +186,25 @@ ul li a:hover {
     color: black;
 }
 .dropMenyu:hover .downMenyu{
+    display: block;
+}
+.downMenyu2{
+    position: absolute;
+    z-index: 3;
+    background-color: #ff4f81;
+    display: none;
+}
+.downMenyu2 a{
+    display: block;
+    color: white;
+    padding: 10px;
+    font-size: initial;
+    border: 1px solid #b6b6b6;
+}
+.downMenyu2 a:hover{
+    color: black;
+}
+.dropMenyu2:hover .downMenyu2{
     display: block;
 }
 /******************************************************* Menyu left drop *******************************************************/

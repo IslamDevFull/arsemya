@@ -170,7 +170,25 @@
         .dropMenyu:hover .downMenyu{
             display: block;
         }
-
+        .downMenyu2{
+            position: absolute;
+            z-index: 3;
+            background-color: #F190B7;
+            display: none;
+        }
+        .downMenyu2 a{
+            display: block;
+            color: white;
+            padding: 10px;
+            font-size: initial;
+            border: 1px solid #b6b6b6;
+        }
+        .downMenyu2 a:hover{
+            color: black;
+        }
+        .dropMenyu2:hover .downMenyu2{
+            display: block;
+        }
         /******************************************************* Menyu left drop *******************************************************/
         .spanchik {
             font-size: 30px;
@@ -995,7 +1013,15 @@
                         <a href="upakovka.html">Упаковка грузов</a>
                     </div>
                 </li>
-                <li><a href="perevozki.html">Грузоперевозки</a></li>
+                <li class="dropMenyu2"><a href="perevozki.html">Грузоперевозки</a>
+                    <div class="downMenyu2">
+                        <a href="avto.html">Автомобильные перевозки</a>
+                        <a href="poiz.html">Железнодорожные перевозки</a>
+                        <a href="avia.html">Авиаперевозки</a>
+                        <a href="kruiz.html">Морские перевозки</a>
+                        <a href="container.html">Контейнерные перевозки</a>
+                    </div>
+                </li>
                 <li><a href="contact.html">Контакты</a></li>
             </ul>
         </div>
