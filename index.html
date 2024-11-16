@@ -156,8 +156,8 @@
                 <div class="langDown">
                     <a onclick="uz()">UZ</a>
                     <a onclick="ru()">RU</a>
-                    <a>TURK</a>
-                    <a>ENG</a>
+                    <a onclick="turk()">TURK</a>
+                    <a onclick="eng()">ENG</a>
                 </div>
             </div>
             <div class="contact2">
@@ -166,8 +166,8 @@
         </div>
         <div class="menyu">
             <ul>
-                <li><a class="lang3" href="index.html" style="color: #ff4f81;">Главная</a></li>
-                <li><a class="lang4" href="pages/about.html">О компании</a></li>
+                <li><a class="lang3" id="lang3" href="index.html" style="color: #ff4f81;">Главная</a></li>
+                <li><a class="lang4" id="lang4" onclick="about()">О компании</a></li>
                 <li class="dropMenyu"><a class="lang5" href="pages/uslugi.html">Услуги</a>
                     <div class="downMenyu">
                         <a href="pages/trans.html" id="lang6">Транспортные услуги</a>
@@ -213,7 +213,7 @@
             </div>
         </div>
         <!-- Swiper -->
-        <div class="sweperFon">
+        <div class="sweperFon allNone">
             <div class="swiper mySwiper">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide" style="background-image: url(img/slide_1.jpg);">
@@ -237,21 +237,23 @@
                 <div class="swiper-pagination"></div>
             </div>
         </div>
-        <div class="content">
+        <div class="content allNone">
             <h1 id="lang25">Виды перевозок</h1>
             <div class="contBox">
                 <div id="lang26" class="box" style="background-image: url(img/box_1.jpg);">Автомобильные перевозки</div>
                 <div id="lang27" class="box" style="background-image: url(img/box_2.jpg);">Авиаперевозки</div>
                 <div id="lang28" class="box" style="background-image: url(img/box_3.jpg);">Морские перевозки</div>
-                <div id="lang29" class="box" style="background-image: url(img/box_4.jpg);">Железнодорожные перевозки</div>
+                <div id="lang29" class="box" style="background-image: url(img/box_4.jpg);">Железнодорожные перевозки
+                </div>
                 <div id="lang30" class="box" style="background-image: url(img/box_5.jpg);">Сборные грузы</div>
-                <div id="lang31" class="box" style="background-image: url(img/box_6.jpg);">Мультимодальные грузоперевозки</div>
+                <div id="lang31" class="box" style="background-image: url(img/box_6.jpg);">Мультимодальные
+                    грузоперевозки</div>
             </div>
             <div class="btnBox">
                 <button class="btn1"><a id="lang32" href="pages/perevozki.html">Все виды</a></button>
             </div>
         </div>
-        <div class="content1">
+        <div class="content1 allNone">
             <h1 id="lang33">Наши услуги</h1>
             <div class="contBox1">
                 <div class="box1">
@@ -323,7 +325,7 @@
                 <button class="btn2"><a href="pages/uslugi.html" id="lang46">Все услуги</a></button>
             </div>
         </div>
-        <div class="content2">
+        <div class="content2 allNone">
             <div class="contBox2">
                 <div class="box2">
                     <h1 id="lang47">О компании</h1>
@@ -338,7 +340,7 @@
                         и кодовые услуги.
                     </p>
                     <div class="btn3Box">
-                        <a class="btn3 lang50" href="pages/about.html">Подробнее</a>
+                        <a class="btn3" id="lang50" href="pages/about.html">Подробнее</a>
                     </div>
                 </div>
                 <div class="box2_img">
@@ -425,7 +427,7 @@
                 </div>
             </div>
         </div>
-        <div class="content3">
+        <div class="content3 allNone">
             <h1 id="lang55">Наши популярные направления</h1>
             <div class="contBox3">
                 <div class="box3">
@@ -433,64 +435,46 @@
                         <img src="img/flag2.png" alt="Error">
                         <h1 id="lang56">Турция</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
                 <div class="box3">
                     <div class="imgBox">
                         <img src="img/flag6.png" alt="Error">
                         <h1 id="lang57">Россия</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
                 <div class="box3">
                     <div class="imgBox">
                         <img src="img/flag5.png" alt="Error">
                         <h1 id="lang58">Узбекистан</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
                 <div class="box3">
                     <div class="imgBox">
                         <img src="img/flag4.png" alt="Error">
                         <h1 id="lang59">ОАЭ</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
                 <div class="box3">
                     <div class="imgBox">
                         <img src="img/flag3.png" alt="Error">
                         <h1 id="lang60">Казахстан</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
                 <div class="box3">
                     <div class="imgBox">
                         <img src="img/flag1.png" alt="Error">
                         <h1 id="lang61">КНР</h1>
                     </div>
-                    <span class="spanBox">
-                        <a class="lang50">Подробнее</a>
-                    </span>
                 </div>
             </div>
             <!-- <div class="btnBox">
                 <button class="btn3">Все направления</button>
             </div> -->
         </div>
-        <div class="content4">
+        <div class="content4 allNone">
             <div class="contBox4">
                 <div class="box4_1">
-                    <h1>Отвечаем, опережая ваши вопросы</h1>
+                    <h1 id="lang62">Отвечаем, опережая ваши вопросы</h1>
                     <div class="linkBox">
                         <div class="linkContact_1">
                             <h2><a href="tel:+998914093474">+(998)91 409-34-74</a></h2>
@@ -583,53 +567,57 @@
                         </div>
                     </div>
                     <div class="btnBox vopros">
-                        <h2>или задайте вопрос на сайте и мы Вам перезвоним</h2>
-                        <button class="btn3">Задать вопрос</button>
+                        <h2 id="lang63">или задайте вопрос на сайте и мы Вам перезвоним</h2>
+                        <button id="lang64" class="btn3">Задать вопрос</button>
                     </div>
                 </div>
                 <div class="box4_2">
-                    <div class="dr drop">Какие услуги вы предлагаете? <i class="fa-solid fa-angles-down"></i></div>
+                    <div class="dr drop" id="lang65">Какие услуги вы предлагаете? <i
+                            class="fa-solid fa-angles-down"></i></div>
                     <div class="dw down">
-                        <p>
+                        <p id="lang66">
                             Мы предоставляем широкий спектр услуг, включая транспортные перевозки, таможенное
                             оформление, согласование маршрутов, страхование грузов, хранение и упаковку грузов.
                         </p>
                     </div>
-                    <div class="dr drop-1">Каковы сроки доставки грузов? <i class="fa-solid fa-angles-down"></i></div>
+                    <div class="dr drop-1" id="lang67">Каковы сроки доставки грузов? <i
+                            class="fa-solid fa-angles-down"></i></div>
                     <div class="dw down-1">
-                        <p>
+                        <p id="lang68">
                             Сроки доставки зависят от маршрута, типа груза и выбранного способа перевозки. Мы всегда
                             сообщаем клиентам точные сроки на этапе согласования.
                         </p>
                     </div>
-                    <div class="dr drop-2">Как осуществляется страхование грузов? <i
+                    <div class="dr drop-2" id="lang69">Как осуществляется страхование грузов? <i
                             class="fa-solid fa-angles-down"></i>
                     </div>
                     <div class="dw down-2">
-                        <p>
+                        <p id="lang70">
                             Мы предлагаем страхование грузов на всех этапах перевозки. Наши специалисты помогут вам
                             выбрать оптимальную программу страхования в зависимости от типа груза и рисков.
                         </p>
                     </div>
-                    <div class="dr drop-3">Каковы условия хранения грузов? <i class="fa-solid fa-angles-down"></i></div>
+                    <div class="dr drop-3" id="lang71">Каковы условия хранения грузов? <i
+                            class="fa-solid fa-angles-down"></i></div>
                     <div class="dw down-3">
-                        <p>
+                        <p id="lang72">
                             Мы обеспечиваем безопасное и надежное хранение грузов на нашем складе. Условия хранения
                             могут быть адаптированы в зависимости от требований клиента и типа груза.
                         </p>
                     </div>
-                    <div class="dr drop-4">Как можно отследить статус груза? <i class="fa-solid fa-angles-down"></i>
+                    <div class="dr drop-4" id="lang73">Как можно отследить статус груза? <i
+                            class="fa-solid fa-angles-down"></i>
                     </div>
                     <div class="dw down-4">
-                        <p>
+                        <p id="lang74">
                             Мы предоставляем нашим клиентам возможность отслеживать статус груза в режиме реального
                             времени через наш сайт или по запросу у менеджера.
                         </p>
                     </div>
-                    <div class="dr drop-5">Какие документы необходимы для таможенного оформления? <i
+                    <div class="dr drop-5" id="lang75">Какие документы необходимы для таможенного оформления? <i
                             class="fa-solid fa-angles-down"></i></div>
                     <div class="dw down-5">
-                        <p>
+                        <p id="lang76">
                             Для таможенного оформления обычно требуются инвойс, упаковочный лист, сертификаты
                             соответствия и другие документы в зависимости от типа груза и страны назначения. Наши
                             специалисты помогут вам собрать необходимые документы.
@@ -638,48 +626,48 @@
                 </div>
             </div>
         </div>
-        <div class="content5">
-            <h1>С нами легко сотрудничать</h1>
+        <div class="content5 allNone">
+            <h1 id="lang77">С нами легко сотрудничать</h1>
             <div class="box5">
                 <div class="cartBox">
                     <h1>1</h1>
                     <div>
-                        <h2>Вы звоните или оставляете заявку</h2>
-                        <p>Указываете какой вид работ/товара Вас интересует</p>
+                        <h2 id="lang78">Вы звоните или оставляете заявку</h2>
+                        <p id="lang79">Указываете какой вид работ/товара Вас интересует</p>
                     </div>
                 </div>
                 <div class="cartBox">
                     <h1>2</h1>
                     <div>
-                        <h2>Заключаем договор</h2>
-                        <p>Заключаем договор на оказание услуг</p>
+                        <h2 id="lang80">Заключаем договор</h2>
+                        <p id="lang81">Заключаем договор на оказание услуг</p>
                     </div>
                 </div>
                 <div class="cartBox">
                     <h1>3</h1>
                     <div>
-                        <h2>Производим расчет</h2>
-                        <p>Все сделаем качественно!</p>
+                        <h2 id="lang82">Производим расчет</h2>
+                        <p id="lang83">Все сделаем качественно!</p>
                     </div>
                 </div>
                 <div class="cartBox">
                     <h1>4</h1>
                     <div>
-                        <h2>Производится оплата</h2>
-                        <p>У нас доступные цены</p>
+                        <h2 id="lang84">Производится оплата</h2>
+                        <p id="lang85">У нас доступные цены</p>
                     </div>
                 </div>
                 <div class="cartBox">
                     <h1>5</h1>
                     <div>
-                        <h2>Выполняем работу</h2>
-                        <p>Вам предоставляется персональный менеджер</p>
+                        <h2 id="lang86">Выполняем работу</h2>
+                        <p id="lang87">Вам предоставляется персональный менеджер</p>
                     </div>
                 </div>
             </div>
         </div>
-        <div class="content6">
-            <h1>Нам доверяют лучшие</h1>
+        <div class="content6 allNone">
+            <h1 id="lang88">Нам доверяют лучшие</h1>
             <div class="box6">
                 <div class="logoBox">
                     <h3>Називание компании</h3>
@@ -699,24 +687,57 @@
                 </div>
             </div>
         </div>
-        <div class="maps">
-            <h1>Найдите нас на карте.</h1>
+        <div class="maps allNone">
+            <h1 id="lang89">Найдите нас на карте.</h1>
             <div class="map" id="map"></div>
+        </div>
+        <div id="about" class="about">
+            <div class="aboutBox">
+                <h1 id="lang104">О компании</h1>
+                <p id="lang105">
+                    «Арсемия» происходит от английского и русского слов, означающих «Большая семья». Арсемия создается в
+                    академии логистики с 2023 года на основе 15-летнего опыта. Логистическая Академия «Аремия»
+                    осуществляет обучение по 5 направлениям.
+                </p>
+                <p id="lang106">
+                    С 2009 года «Арсемия» выступает дистрибьюторским агентством по экспортно-импортным продажам и
+                    закупкам между странами СНГ и СГН. За 15 лет работы оказано транспортное обслуживание, логистика и
+                    кодовые услуги.
+
+                </p>
+                <br>
+                <p id="lang107">
+                    Тогаева Шахноза Зоировна, руководитель компании «Арсемия», родилась 15 июня 1991 года в городе
+                    Бухара. Окончил факультет управления международными продажами в Лондоне. Он является основателем
+                    Логистической Академии в Ташкенте, Самарканде и Бухаре в Узбекистане. Менеджер по международным
+                    продажам и сертифицированный бухгалтер, владелец 6 центров обучения и обучения иностранным языкам.
+                </p>
+                <p id="lang108">
+                    Оказывает услуги по грузоперевозкам с Россией, Польшей, Литвой, Украиной, Казахстаном, Киргизией,
+                    Таджикистаном, Турцией, Италией, Германией, Грузией, Ираном и Азербайджаном.
+
+                </p>
+                <p id="lang109">
+                    Black Road оказывает услуги по продаже, покупке и транспортировке множества товаров из любой страны
+                    в любую страну морским и железнодорожным транспортом.
+
+                </p>
+            </div>
         </div>
         <footer>
             <div class="box7 tel7">
-                <h1>Контакты</h1>
-                <p>Телефон горячей линии:</p>
+                <h1 id="lang90">Контакты</h1>
+                <p id="lang91">Телефон горячей линии:</p>
                 <h2><a href="tel:+998914093474">+(998)91 409-34-74</a></h2>
                 <h2><a href="tel:+998942033474">+(998)94 203-34-74</a></h2>
-                <p>Адрес офиса:</p>
-                <h4>Узбекистан г. Бухара, улица Вапкент, дом 111</h4>
+                <p id="lang92">Адрес офиса:</p>
+                <h4 id="lang93">Узбекистан г. Бухара, улица Вапкент, дом 111</h4>
                 <p>E-mail:</p>
                 <a>arsemyalogistic@mail.ru</a>
-                <p>График работы офиса:</p>
-                <h4>Пн-Пт с 9:00 до 18:00</h4>
-                <h4>Суббота с 10:00 до 17:00</h4>
-                <h4>Воскресенье - выходной</h4>
+                <p id="lang94">График работы офиса:</p>
+                <h4 id="lang95">Пн-Пт с 9:00 до 18:00</h4>
+                <h4 id="lang96">Суббота с 10:00 до 17:00</h4>
+                <h4 id="lang97">Воскресенье - выходной</h4>
                 <i class="fa-brands fa-telegram"></i>
                 <i class="fa-brands fa-instagram"></i>
                 <i class="fa-brands fa-facebook"></i>
@@ -724,7 +745,7 @@
                 <i class="fa-brands fa-whatsapp"></i>
             </div>
             <div class="box7 a7">
-                <h1>Услуги</h1>
+                <h1 id="lang98">Услуги</h1>
                 <a class="lang3" href="index.html"><span>Главная</span></a>
                 <a class="lang4" href="pages/about.html"><span>О компании</span></a>
                 <a class="lang5" href="pages/uslugi.html"><span>Услуги</span></a>
@@ -732,18 +753,18 @@
                 <a class="lang18" href="pages/contact.html"><span>Контакты</span></a>
             </div>
             <div class="box7 input7">
-                <h1>Получите бесплатную консультацию</h1>
-                <p>Менеджер свяжется с вами в удобное для вас время</p>
+                <h1 id="lang99">Получите бесплатную консультацию</h1>
+                <p id="lang100">Менеджер свяжется с вами в удобное для вас время</p>
                 <div class="inputBox7">
-                    <h3>Ваше имя:</h3>
+                    <h3 id="lang101">Ваше имя:</h3>
                     <input type="text">
                 </div>
                 <div class="inputBox7">
-                    <h3>Телефон:*</h3>
+                    <h3 id="lang102">Телефон:*</h3>
                     <input type="text">
                 </div>
                 <div class="buttonBox7">
-                    <button>Отправить</button>
+                    <button id="lang103">Отправить</button>
                 </div>
             </div>
         </footer>
@@ -850,6 +871,9 @@
             DG.marker([39.78863838394912, 64.41553772214458]).addTo(map).bindPopup('ARSEMYA Транспортно логистическая компания');
         });
     </script>
+    <!-- singil page -->
+    <script src="lib/singilPage.js"></script>
+
     <!-- Lang -->
     <script src="lib/lang.js"></script>
 </body>

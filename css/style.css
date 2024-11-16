@@ -46,11 +46,12 @@ body {
     text-decoration: none;
     /* border: 1px solid green; */
 }
-.contact h2 a svg{
+
+.contact h2 a svg {
     fill: #ff4f81;
     /* border: 1px solid green; */
     width: 25px;
-    
+
 }
 
 .contact h2 a:hover {
@@ -113,14 +114,17 @@ body {
     color: white;
     border: 2px solid #ff4f81;
 }
-.lang{
+
+.lang {
     /* border: 1px solid red; */
     width: 50px;
 }
-.lang img{
+
+.lang img {
     width: 100%;
 }
-.lang .langDown{
+
+.lang .langDown {
     background-color: #ff4f81;
     z-index: 5;
     position: absolute;
@@ -128,17 +132,20 @@ body {
     padding: 5px 0px;
     display: none;
 }
-.lang .langDown a{
+
+.lang .langDown a {
     text-align: center;
     padding: 5px;
     display: block;
     color: white;
     cursor: pointer;
 }
-.lang .langDown a:hover{
+
+.lang .langDown a:hover {
     color: black;
 }
-.lang:hover .langDown{
+
+.lang:hover .langDown {
     display: block;
 }
 
@@ -158,7 +165,8 @@ ul li {
     font-size: 20px;
     cursor: pointer;
 }
-ul li a{
+
+ul li a {
     display: block;
     padding: 5px;
     color: black;
@@ -169,44 +177,52 @@ ul li a:hover {
     color: #ff4f81;
 }
 
-.downMenyu{
+.downMenyu {
     position: absolute;
     z-index: 3;
     background-color: #ff4f81;
     display: none;
 }
-.downMenyu a{
+
+.downMenyu a {
     display: block;
     color: white;
     padding: 10px;
     font-size: initial;
     border: 1px solid #b6b6b6;
 }
-.downMenyu a:hover{
+
+.downMenyu a:hover {
     color: black;
 }
-.dropMenyu:hover .downMenyu{
+
+.dropMenyu:hover .downMenyu {
     display: block;
 }
-.downMenyu2{
+
+.downMenyu2 {
     position: absolute;
     z-index: 3;
     background-color: #ff4f81;
     display: none;
 }
-.downMenyu2 a{
+
+.downMenyu2 a {
     display: block;
     color: white;
     padding: 10px;
     font-size: initial;
     border: 1px solid #b6b6b6;
 }
-.downMenyu2 a:hover{
+
+.downMenyu2 a:hover {
     color: black;
 }
-.dropMenyu2:hover .downMenyu2{
+
+.dropMenyu2:hover .downMenyu2 {
     display: block;
 }
+
 /******************************************************* Menyu left drop *******************************************************/
 .spanchik {
     font-size: 30px;
@@ -400,7 +416,8 @@ ul li a:hover {
     background-color: white;
     border-radius: 10px;
 }
-.btn1 a{
+
+.btn1 a {
     background-color: white;
     text-decoration: none;
     color: #ff4f81;
@@ -452,10 +469,12 @@ button {
     background-color: white;
     color: black;
 }
-.box1 h4{
+
+.box1 h4 {
     color: #ff4f81;
 }
-.box1 a{
+
+.box1 a {
     height: 330px;
     border-radius: 20px;
     padding: 20px 10px;
@@ -514,13 +533,15 @@ button {
     border-radius: 10px;
     margin-top: 20px;
 }
-.btn2 a{
+
+.btn2 a {
     border-radius: 10px;
     padding: 10px 20px;
     display: block;
     text-decoration: none;
     color: white;
 }
+
 .btn2:hover {
     background-color: black;
 }
@@ -920,11 +941,12 @@ button {
     width: 90%;
     margin: auto;
 }
+
 .cartBox {
     text-align: center;
-    width: 250px;
-    background-image: linear-gradient(315deg,  #ff4f81,#F190B7);
-    height: 250px;
+    width: 260px;
+    background-image: linear-gradient(315deg, #ff4f81, #F190B7);
+    height: 270px;
     border-radius: 20px;
     display: flex;
     flex-wrap: wrap;
@@ -932,21 +954,23 @@ button {
     align-items: center;
     align-content: flex-start;
     gap: 10px;
-    padding: 10px;
+    padding: 5px;
     transition: transform 0.3s, box-shadow 0.3s;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
+
 .cartBox:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
-.cartBox div{
+
+.cartBox div {
     /* border: 1px solid red; */
-    
+
 }
 
 .cartBox h1 {
-    background-color: rgb(221, 221, 221,0.3);
+    background-color: rgb(221, 221, 221, 0.3);
     color: white;
     border-radius: 50%;
     width: 60px;
@@ -1000,19 +1024,42 @@ button {
     background-color: #f0f0f0;
     padding: 10px;
 }
+
 /* ****************************************************** map ************************************************** */
-.maps{
+.maps {
     margin-bottom: 50px;
 }
-.maps h1{
+
+.maps h1 {
     margin: 30px 0px;
     text-align: center;
 }
-.map{
+
+.map {
     width: 100%;
     height: 500px;
     margin: auto;
 }
+
+/* ****************************************************** about ************************************************** */
+.about {
+    padding: 50px 0px;
+}
+
+.aboutBox {
+    width: 80%;
+    margin: auto;
+}
+
+.aboutBox h1 {
+    font-size: 40px;
+    margin: 30px;
+}
+
+.aboutBox p {
+    font-size: 20px;
+}
+
 /* ****************************************************** footer ************************************************** */
 footer {
     background-color: #333;
@@ -1252,9 +1299,10 @@ footer {
     .box1 {
         width: 370px;
     }
-    .box1 a{
+
+    .box1 a {
         height: 335px;
-        
+
     }
 
     .box1 h4 {
@@ -1325,6 +1373,7 @@ footer {
     .box5 {
         gap: 20px;
     }
+
     .cartBox h2 {
         font-size: 23px;
     }
@@ -1430,10 +1479,11 @@ footer {
     .tel7 {
         padding: 0px 0px;
     }
+
     /* ****************************************************** Header ************************************************** */
-.header {
-    padding: 10px 20px;
-}
+    .header {
+        padding: 10px 20px;
+    }
 }
 
 
@@ -1487,9 +1537,11 @@ footer {
         height: initial;
         gap: 5px;
     }
-    .contact h2 a svg{
+
+    .contact h2 a svg {
         width: 20px;
     }
+
     .contact1 {
         gap: 5px;
         width: 20%;
@@ -1543,9 +1595,10 @@ footer {
     .box1 {
         width: 250px;
     }
-    .box1 a{
+
+    .box1 a {
         height: 250px;
-        
+
     }
 
     .box1 h4 {
@@ -1950,9 +2003,19 @@ footer {
     .content5>h1 {
         font-size: 40px;
     }
+
     /***  doverayut  ***/
     .content6 h1 {
         font-size: 40px;
+    }
+
+    /*** about ****/
+    .aboutBox {
+        width: 90%;
+    }
+
+    .aboutBox p {
+        font-size: 20px;
     }
 
     /*** footer ***/
@@ -2077,11 +2140,12 @@ footer {
         font-size: 30px;
     }
 
-    .cartBox{
+    .cartBox {
         width: 100%;
         height: 100px;
         flex-wrap: nowrap;
     }
+
     .cartBox h2 {
         font-size: 20px;
     }
@@ -2111,6 +2175,7 @@ footer {
     .a7 a span {
         padding: 10px;
     }
+
     .tel7 {
         padding-left: 15px;
     }
@@ -2195,11 +2260,12 @@ footer {
         align-content: center;
         gap: 10px;
     }
-    .box1 a{
+
+    .box1 a {
         height: 230px;
 
     }
-    
+
     .box1 p {
         margin-top: 0px;
     }
@@ -2279,17 +2345,28 @@ footer {
         gap: 2px;
         padding: 5px;
     }
-    .cartBox div{
+
+    .cartBox div {
         width: 300px;
     }
-    .cartBox h1{
+
+    .cartBox h1 {
         width: 50px;
         height: 50px;
     }
-    
+
     /***  doverayut  ***/
     .content6 h1 {
         font-size: 30px;
+    }
+
+    /*** about ***/
+    .aboutBox h1 {
+        font-size: 30px;
+    }
+
+    .aboutBox p {
+        font-size: 18px;
     }
 
     /***  footer ***/
@@ -2302,11 +2379,11 @@ footer {
         text-align: center;
         font-size: 25px;
     }
-    
+
     .input7 h1 {
         font-size: 25px;
     }
-    
+
     .tel7 {
         width: 90%;
         text-align: center;
