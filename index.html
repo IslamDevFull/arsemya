@@ -170,19 +170,19 @@
                 <li onclick="about()"><a class="lang4" id="lang4">О компании</a></li>
                 <li class="dropMenyu" onclick="uslugi()"><a class="lang5" id="lang5">Услуги</a>
                     <div class="downMenyu">
-                        <a href="pages/trans.html" id="lang6">Транспортные услуги</a>
-                        <a href="pages/tamojni.html" id="lang7">Таможенное оформление</a>
-                        <a href="pages/marshrut.html" id="lang8">Согласование маршрута</a>
-                        <a href="pages/straxovka.html" id="lang9">Страхование грузов</a>
-                        <a href="pages/sklad.html" id="lang10">Хранение грузов</a>
-                        <a href="pages/upakovka.html" id="lang11">Упаковка грузов</a>
+                        <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                        <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                        <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                        <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                        <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                        <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
                     </div>
                 </li>
                 <li class="dropMenyu2" onclick="perevoz()"><a class="lang12" id="lang12">Грузоперевозки</a>
                     <div class="downMenyu2">
-                        <a href="pages/avto.html" id="lang13">Автомобильные перевозки</a>
-                        <a href="pages/poiz.html" id="lang14">Железнодорожные перевозки</a>
-                        <a href="pages/avia.html" id="lang15">Авиаперевозки</a>
+                        <a class="lang13">Автомобильные перевозки</a>
+                        <a class="lang14">Железнодорожные перевозки</a>
+                        <a class="lang15">Авиаперевозки</a>
                         <a href="pages/kruiz.html" id="lang16">Морские перевозки</a>
                         <a href="pages/container.html" id="lang17">Контейнерные перевозки</a>
                     </div>
@@ -240,89 +240,77 @@
         <div class="content allNone">
             <h1 id="lang25">Виды перевозок</h1>
             <div class="contBox">
-                <div id="lang26" class="box" style="background-image: url(img/box_1.jpg);">Автомобильные перевозки</div>
-                <div id="lang27" class="box" style="background-image: url(img/box_2.jpg);">Авиаперевозки</div>
+                <div class="box lang13" style="background-image: url(img/box_1.jpg);">Автомобильные перевозки</div>
+                <div class="box lang15" style="background-image: url(img/box_2.jpg);">Авиаперевозки</div>
                 <div id="lang28" class="box" style="background-image: url(img/box_3.jpg);">Морские перевозки</div>
-                <div id="lang29" class="box" style="background-image: url(img/box_4.jpg);">Железнодорожные перевозки
+                <div class="box lang14" style="background-image: url(img/box_4.jpg);">Железнодорожные перевозки
                 </div>
                 <div id="lang30" class="box" style="background-image: url(img/box_5.jpg);">Сборные грузы</div>
                 <div id="lang31" class="box" style="background-image: url(img/box_6.jpg);">Мультимодальные
                     грузоперевозки</div>
             </div>
             <div class="btnBox">
-                <button class="btn1"><a id="lang32" href="pages/perevozki.html">Все виды</a></button>
+                <button class="btn1" id="lang32" onclick="perevoz()">Все виды</button>
             </div>
         </div>
         <div class="content1 allNone">
             <h1 id="lang33">Наши услуги</h1>
             <div class="contBox1">
-                <div class="box1">
-                    <a href="pages/trans.html">
-                        <div class="svg s1" style="background-image: url(svg/shape_3.svg);"></div>
-                        <h4 id="lang34">Транспортные услуги</h4>
-                        <p id="lang35">
-                            Мы обеспечиваем надежную и своевременную доставку грузов по любым направлениям. Наш опыт и
-                            профессионализм гарантируют безопасную транспортировку и оптимизацию затрат.
-                        </p>
-                    </a>
+                <div class="box1" onclick="trans()">
+                    <div class="svg s1" style="background-image: url(svg/shape_3.svg);"></div>
+                    <h4 class="lang6">Транспортные услуги</h4>
+                    <p id="lang35">
+                        Мы обеспечиваем надежную и своевременную доставку грузов по любым направлениям. Наш опыт и
+                        профессионализм гарантируют безопасную транспортировку и оптимизацию затрат.
+                    </p>
                 </div>
-                <div class="box1">
-                    <a href="pages/tamojni.html">
-                        <div class="svg s2" style="background-image: url(svg/shape_2_1.svg);"></div>
-                        <h4 id="lang36">Таможенное оформление</h4>
-                        <p id="lang37">
-                            Мы оперативно и безошибочно оформляем все необходимые таможенные документы, обеспечивая
-                            быстрое
-                            прохождение таможни и минимизацию рисков задержек.
-                        </p>
-                    </a>
+                <div class="box1" onclick="tamojni()">
+                    <div class="svg s2" style="background-image: url(svg/shape_2_1.svg);"></div>
+                    <h4 class="lang7">Таможенное оформление</h4>
+                    <p id="lang37">
+                        Мы оперативно и безошибочно оформляем все необходимые таможенные документы, обеспечивая
+                        быстрое
+                        прохождение таможни и минимизацию рисков задержек.
+                    </p>
                 </div>
-                <div class="box1">
-                    <a href="pages/marshrut.html">
-                        <div class="svg s2" style="background-image: url(svg/shape_4_1.svg);"></div>
-                        <h4 id="lang38">Согласование маршрута</h4>
-                        <p id="lang39">
-                            Мы подбираем оптимальные маршруты для перевозки грузов, учитывая сроки, стоимость и
-                            безопасность, чтобы обеспечить быструю и эффективную доставку.
-                        </p>
-                    </a>
+                <div class="box1" onclick="marshrut()">
+                    <div class="svg s2" style="background-image: url(svg/shape_4_1.svg);"></div>
+                    <h4 class="lang8">Согласование маршрута</h4>
+                    <p id="lang39">
+                        Мы подбираем оптимальные маршруты для перевозки грузов, учитывая сроки, стоимость и
+                        безопасность, чтобы обеспечить быструю и эффективную доставку.
+                    </p>
                 </div>
-                <div class="box1">
-                    <a href="pages/straxovka.html">
-                        <div class="svg s2" style="background-image: url(svg/shape_6_1.svg);"></div>
-                        <h4 id="lang40">Страхование грузов</h4>
-                        <p id="lang41">
-                            Мы предоставляем надежные услуги по страхованию грузов, защищая ваши товары от возможных
-                            рисков
-                            на всех этапах перевозки.
-                        </p>
-                    </a>
+                <div class="box1" onclick="straxovka()">
+                    <div class="svg s2" style="background-image: url(svg/shape_6_1.svg);"></div>
+                    <h4 class="lang9">Страхование грузов</h4>
+                    <p id="lang41">
+                        Мы предоставляем надежные услуги по страхованию грузов, защищая ваши товары от возможных
+                        рисков
+                        на всех этапах перевозки.
+                    </p>
                 </div>
-                <div class="box1">
-                    <a href="pages/sklad.html">
-                        <div class="svg s3" style="background-image: url(svg/frame-12.svg); background-color: white;">
-                        </div>
-                        <h4 id="lang42">Хранение грузов</h4>
-                        <p id="lang43">
-                            Мы предлагаем безопасные и надежные услуги по хранению грузов на складах, обеспечивая их
-                            сохранность и доступность в любое время.
-                        </p>
-                    </a>
+                <div class="box1" onclick="sklad()">
+                    <div class="svg s3" style="background-image: url(svg/frame-12.svg); background-color: white;">
+                    </div>
+                    <h4 class="lang10">Хранение грузов</h4>
+                    <p id="lang43">
+                        Мы предлагаем безопасные и надежные услуги по хранению грузов на складах, обеспечивая их
+                        сохранность и доступность в любое время.
+                    </p>
                 </div>
-                <div class="box1">
-                    <a href="pages/upakovka.html">
-                        <div class="svg s4" style="background-image: url(svg/7.svg);background-color: white;"></div>
-                        <h4 id="lang44">Упаковка грузов</h4>
-                        <p id="lang45">
-                            Мы обеспечиваем качественную упаковку грузов, защищая их от повреждений во время
-                            транспортировки
-                            и хранения.
-                        </p>
-                    </a>
+                <div class="box1" onclick="upakovka()">
+                    <div class="svg s4" style="background-image: url(svg/7.svg);background-color: white;"></div>
+                    <h4 class="lang11">Упаковка грузов</h4>
+                    <p id="lang45">
+                        Мы обеспечиваем качественную упаковку грузов, защищая их от повреждений во время
+                        транспортировки
+                        и хранения.
+                    </p>
                 </div>
             </div>
             <div class="btnBox">
-                <button class="btn2"><a href="pages/uslugi.html" id="lang46">Все услуги</a></button>
+                <button onclick="uslugi()" class="btn2" id="lang46">Все услуги</button>
             </div>
         </div>
         <div class="content2 allNone">
@@ -784,12 +772,12 @@
                     полную информацию о возможностях и преимуществах наших услуг.
                 </p>
                 <div class="uslugiBTN">
-                    <a id="lang126">Транспортные услуги</a>
-                    <a id="lang127">Таможенное оформление</a>
-                    <a id="lang128">Согласование маршрута</a>
-                    <a id="lang129">Страхование грузов</a>
-                    <a id="lang130">Хранение грузов</a>
-                    <a id="lang131">Упаковка грузов</a>
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
                 </div>
             </div>
         </div>
@@ -798,23 +786,26 @@
                 <h1 id="lang132">Виды перевозок</h1>
                 <div>
                     <p id="lang133">
-                        Мы предлагаем различные виды перевозок, чтобы обеспечить наиболее эффективное решение для вашего бизнеса:
+                        Мы предлагаем различные виды перевозок, чтобы обеспечить наиболее эффективное решение для вашего
+                        бизнеса:
                     </p>
-                    <h2 id="lang134">Автомобильные перевозки</h2>
+                    <h2 class="lang13">Автомобильные перевозки</h2>
                     <p id="lang135">
-                        быстрый и гибкий способ доставки по городу, региону или стране. Подходит для срочных и регулярных поставок.
+                        быстрый и гибкий способ доставки по городу, региону или стране. Подходит для срочных и
+                        регулярных поставок.
                     </p>
                     <a class="lang50">Подробнее</a>
                 </div>
                 <div>
-                    <h2 id="lang136">Железнодорожные перевозки</h2>
+                    <h2 class="lang14">Железнодорожные перевозки</h2>
                     <p id="lang137">
-                        экономичное решение для крупных и тяжеловесных грузов на большие расстояния, с высокой степенью надёжности.
+                        экономичное решение для крупных и тяжеловесных грузов на большие расстояния, с высокой степенью
+                        надёжности.
                     </p>
                     <a class="lang50">Подробнее</a>
                 </div>
                 <div>
-                    <h2 id="lang138">Авиаперевозки</h2>
+                    <h2 class="lang15">Авиаперевозки</h2>
                     <p id="lang139">
                         лучший выбор для срочных международных поставок, требующих минимального времени в пути.
                     </p>
@@ -823,14 +814,16 @@
                 <div>
                     <h2 id="lang140">Морские перевозки</h2>
                     <p id="lang141">
-                        оптимальный вариант для межконтинентальных грузов, особенно больших партий и негабаритных товаров.
+                        оптимальный вариант для межконтинентальных грузов, особенно больших партий и негабаритных
+                        товаров.
                     </p>
                     <a class="lang50">Подробнее</a>
                 </div>
                 <div>
                     <h2 id="lang142">Контейнерные перевозки</h2>
                     <p id="lang143">
-                        Каждый вид перевозки можно адаптировать под ваши потребности и особенности груза, обеспечивая баланс между скоростью доставки и затратами.
+                        Каждый вид перевозки можно адаптировать под ваши потребности и особенности груза, обеспечивая
+                        баланс между скоростью доставки и затратами.
                     </p>
                     <a class="lang50">Подробнее</a>
                 </div>
@@ -865,6 +858,314 @@
                 </div>
                 <div class="col_2">
                     <div class="infoMap" id="infoMap"></div>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="trans">
+            <div class="uslugiAllBox">
+                <h1 class="lang6">Транспортные услуги</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/transport.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang145">
+                            Мы предлагаем комплексные транспортные решения, обеспечивая безопасную и своевременную
+                            доставку
+                            ваших грузов по всему миру. Благодаря широкой сети партнёров и опыту в управлении
+                            логистическими
+                            процессами, мы подбираем оптимальные маршруты и виды транспорта (автомобильный,
+                            железнодорожный,
+                            морской, авиа), соответствующие вашим потребностям и бюджету.
+                        </p>
+                        <br>
+                        <p id="lang146">
+                            Наша команда специалистов сопровождает каждый этап транспортировки, контролируя все процессы
+                            — от
+                            загрузки и оформления документов до отслеживания в реальном времени. Мы гарантируем
+                            индивидуальный
+                            подход, гибкость и точность доставки для каждого клиента, помогая вам быть уверенными в
+                            надёжности
+                            вашего груза.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="tamojni">
+            <div class="uslugiAllBox">
+                <h1 class="lang7">Таможенные услуги</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/tamojni.jpeg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang147">
+                            Мы предлагаем полный спектр услуг по таможенному оформлению, чтобы процесс пересечения
+                            границ для ваших грузов проходил максимально быстро и без задержек. Наши специалисты
+                            обладают глубокими знаниями в области таможенного законодательства и процедур, что позволяет
+                            эффективно оформлять любые виды товаров.
+                        </p>
+                        <br>
+                        <p id="lang148">
+                            Мы берём на себя подготовку всех необходимых документов, консультирование по вопросам
+                            таможенных пошлин, тарифов и требований для ввоза и вывоза продукции. Мы минимизируем
+                            возможные риски и задержки, чтобы ваш груз прибыл в пункт назначения вовремя. С нами вы
+                            можете быть уверены, что оформление ваших грузов пройдёт профессионально и с соблюдением
+                            всех правил и стандартов.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="marshrut">
+            <div class="uslugiAllBox">
+                <h1 class="lang8">Согласование маршрута</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/mar.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang149">
+                            Мы предлагаем услугу согласования маршрута для оптимальной и безопасной доставки ваших
+                            грузов. Наши специалисты анализируют все возможные пути и подбирают наиболее эффективный
+                            маршрут, учитывая такие факторы, как стоимость, время в пути, особенности груза и возможные
+                            риски. Мы также согласовываем маршруты с учётом специфических требований вашего бизнеса и
+                            нормативных требований, включая разрешения для специальных и крупногабаритных грузов
+                        </p>
+                        <br>
+                        <p id="lang150">
+                            Каждый этап тщательно планируется и согласовывается, чтобы минимизировать затраты и
+                            предотвратить задержки. С нашим подходом ваш груз всегда будет в пути на максимально
+                            выгодных условиях и прибудет к месту назначения вовремя и в целости.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="straxovka">
+            <div class="uslugiAllBox">
+                <h1 class="lang9">Страхование грузов</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/stax.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang151">
+                            Мы предоставляем услугу страхования грузов, чтобы обеспечить вам полное спокойствие и защиту
+                            от любых непредвиденных ситуаций в процессе транспортировки. Страхование покрывает широкий
+                            спектр рисков, таких как повреждения, утрата груза, аварии, природные катаклизмы и другие
+                            непредвиденные обстоятельства.
+                        </p>
+                        <br>
+                        <p id="lang152">
+                            Наши специалисты помогут подобрать оптимальные страховые условия, учитывая вид, ценность и
+                            маршрут груза, а также особенности вашего бизнеса. Благодаря нашему сотрудничеству с
+                            надёжными страховыми компаниями вы можете быть уверены, что ваш груз защищён на каждом этапе
+                            пути.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="sklad">
+            <div class="uslugiAllBox">
+                <h1 class="lang10">Хранение грузов</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/sclad.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang153">
+                            Мы предлагаем профессиональные складские услуги для временного хранения ваших грузов в
+                            безопасных и современных условиях. Наши склады оборудованы всем необходимым для хранения
+                            разных типов товаров, включая скоропортящиеся, ценные и крупногабаритные грузы. У нас
+                            предусмотрены различные температурные режимы, системы безопасности и круглосуточное
+                            видеонаблюдение, чтобы ваш груз был в полной сохранности.
+                        </p>
+                        <br>
+                        <p id="lang154">
+                            Мы обеспечиваем гибкие условия хранения — от краткосрочного до длительного — и предлагаем
+                            дополнительные услуги по сортировке, упаковке и подготовке грузов к дальнейшей отправке.
+                            Наша команда управляет процессом хранения на каждом этапе, гарантируя сохранность и
+                            готовность грузов к транспортировке в любое время.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="upakovka">
+            <div class="uslugiAllBox">
+                <h1 class="lang11">Упаковка грузов</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/upakovka.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <p id="lang155">
+                            Мы предлагаем профессиональные услуги по упаковке грузов, чтобы гарантировать их сохранность
+                            и защиту на всех этапах транспортировки. Наша команда подбирает оптимальные упаковочные
+                            материалы и методы в зависимости от типа, размеров и особенностей вашего груза. Мы
+                            используем прочные, надёжные материалы, обеспечивающие защиту от влаги, пыли, вибраций и
+                            механических повреждений.
+                        </p>
+                        <br>
+                        <p id="lang156">
+                            Кроме стандартной упаковки, мы предоставляем специализированные решения для хрупких,
+                            дорогостоящих и негабаритных грузов. С нашей упаковкой ваш груз будет надёжно защищён,
+                            независимо от дальности и условий перевозки.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                    <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                    <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                    <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                    <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                    <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="avto">
+            <div class="uslugiAllBox">
+                <h1 class="lang13">Автомобильные перевозки</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/avto2.png" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <h3 id="lang157">Скорость и гибкость на колёсах</h3>
+                        <p id="lang158">
+                            Представьте себе доставку, где каждый километр пути — под контролем, а ваш груз движется к
+                            цели быстро и безопасно. Наши автомобильные перевозки — это не просто доставка, это путь, в
+                            котором ваш товар получает надёжное сопровождение на каждом этапе.
+                        </p>
+                        <br>
+                        <p id="lang159">
+                            Мы используем современные автомобили, способные справиться с любыми погодными условиями и
+                            рельефом, что позволяет оперативно доставить груз в нужное место. Гибкость маршрутов и
+                            возможность следить за движением груза в реальном времени делают наши автомобильные
+                            перевозки идеальным решением для срочных и регулярных поставок. Ваш груз едет к месту
+                            назначения с гарантией сохранности и в минимальные сроки, с учётом всех особенностей и
+                            требований.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang13">Автомобильные перевозки</a>
+                    <a class="lang14">Железнодорожные перевозки</a>
+                    <a class="lang15">Авиаперевозки</a>
+                    <a>Морские перевозки</a>
+                    <a>Контейнерные перевозки</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="poiz">
+            <div class="uslugiAllBox">
+                <h1 class="lang14">Железнодорожные перевозки</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/poiz.png" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <h3 id="lang160">Надёжность на рельсах времени</h3>
+                        <p id="lang161">
+                            Когда груз отправляется в путь по железной дороге, он обретает уверенность и надёжность в
+                            каждом километре пути. Наши железнодорожные перевозки — это выбор для тех, кто ценит
+                            устойчивость, точность и спокойствие. Доставляя товары по рельсам, мы обеспечиваем не только
+                            безопасность, но и экономичность, что делает этот вид перевозок оптимальным для тяжеловесных
+                            и крупногабаритных грузов на большие расстояния.
+                        </p>
+                        <br>
+                        <p id="lang162">
+                            С железной дорогой не бывает пробок и неожиданных остановок. Мы планируем всё до мелочей:
+                            ваш груз будет двигаться по расписанию, минуя погодные и дорожные риски. Наши
+                            железнодорожные перевозки — это маршрут, где точность встречается с ответственностью, а ваш
+                            груз прибывает вовремя, целым и невредимым.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang13">Автомобильные перевозки</a>
+                    <a class="lang14">Железнодорожные перевозки</a>
+                    <a class="lang15">Авиаперевозки</a>
+                    <a>Морские перевозки</a>
+                    <a>Контейнерные перевозки</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="avia">
+            <div class="uslugiAllBox">
+                <h1 class="lang15">Авиаперевозки</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/avia.png" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <h3 id="lang163">Ваш груз — выше облаков</h3>
+                        <p id="lang164">
+                            Скорость, свобода и надёжность в каждом взлёте! Наши авиаперевозки — это услуга, которая
+                            поднимает ваш груз на крыльях и доставляет его в любую точку мира за минимальное время.
+                            Когда каждый час имеет значение, мы предлагаем решение, где расстояния сжимаются, а ваш груз
+                            буквально парит над границами.
+                        </p>
+                        <br>
+                        <p id="lang165">
+                            Мы работаем с проверенными авиакомпаниями и предлагаем полное сопровождение на всех этапах —
+                            от планирования маршрута и таможенного оформления до контроля и отслеживания полёта.
+                            Авиаперевозки идеально подходят для срочных и ценных грузов, ведь с нами ваш товар движется
+                            не просто быстро, а как по воздуху — прямо к месту назначения, с соблюдением всех требований
+                            и на высоте!
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a class="lang13">Автомобильные перевозки</a>
+                    <a class="lang14">Железнодорожные перевозки</a>
+                    <a class="lang15">Авиаперевозки</a>
+                    <a>Морские перевозки</a>
+                    <a>Контейнерные перевозки</a>
                 </div>
             </div>
         </div>
@@ -922,12 +1223,6 @@
         function closeNav() {
             document.getElementById("mySidenav").style.width = "0";
         }
-        document.querySelector('.catigoryLeft').addEventListener('click', () => {
-            document.querySelector('.sidebar').classList.toggle('sidebarRight');
-        });
-        document.querySelector('.sidebar').addEventListener('click', () => {
-            document.querySelector('.sidebar').classList.toggle('sidebarRight');
-        });
     </script>
     <script>
         $(document).ready(function () {
@@ -1034,5 +1329,6 @@
     <!-- Lang -->
     <script src="lib/lang.js"></script>
 </body>
+<!-- 14 29 136 -->
 
 </html>

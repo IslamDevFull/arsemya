@@ -415,15 +415,10 @@ ul li a:hover {
 }
 
 .btn1 {
+    margin: auto;
     margin-top: 20px;
     border: 0px;
     background-color: white;
-    border-radius: 10px;
-}
-
-.btn1 a {
-    background-color: white;
-    text-decoration: none;
     color: #ff4f81;
     display: block;
     padding: 10px 20px;
@@ -431,8 +426,7 @@ ul li a:hover {
     border: 2px solid #ff4f81;
     font-size: 25px;
 }
-
-.btn1 a:hover {
+.btn1:hover {
     background-color: #ff4f81;
     color: white;
 }
@@ -478,12 +472,13 @@ button {
     color: #ff4f81;
 }
 
-.box1 a {
+.box1{
     height: 330px;
     border-radius: 20px;
     padding: 20px 10px;
     text-decoration: none;
     display: block;
+    cursor: pointer;
 }
 
 .box1 p {
@@ -512,20 +507,20 @@ button {
     background-position: 10px 10px;
 }
 
-.box1 a:hover>.s1 {
+.box1:hover>.s1 {
     background-position: 105px;
 }
 
-.box1 a:hover>.s2 {
+.box1:hover>.s2 {
     background-position: 0px 100px;
 }
 
-.box1 a:hover>.s3 {
+.box1:hover>.s3 {
     background-position: 5px;
     background-size: 35px;
 }
 
-.box1 a:hover>.s4 {
+.box1:hover>.s4 {
     background-position: 8px;
     background-size: 35px;
 }
@@ -535,16 +530,13 @@ button {
     background-color: #ff4f81;
     border: 2px solid #ff4f81;
     border-radius: 10px;
+    margin: auto;
     margin-top: 20px;
-}
-
-.btn2 a {
-    border-radius: 10px;
     padding: 10px 20px;
     display: block;
-    text-decoration: none;
     color: white;
 }
+
 
 .btn2:hover {
     background-color: black;
@@ -1201,6 +1193,62 @@ button {
     height: 500px;
 }
 
+/* ****************************************************** uslugiAllBox ************************************************** */
+.uslugiAllDiv{
+    padding: 50px 0px;
+    /* display: none;    */
+}
+.uslugiAllBox {
+    width: 80%;
+    margin: auto;
+}
+
+.uslugiAllBox h1 {
+    font-size: 40px;
+    margin: 30px;
+}
+
+.uslugiAllBox h2 {
+    margin-top: 50px;
+}
+
+.uslugiAllBox p {
+    font-size: 20px;
+}
+
+.uslugiAllBox .uslugiAllBoxBTN {
+    margin-top: 30px;
+}
+
+.uslugiAllBox .uslugiAllBoxBTN a {
+    text-decoration: none;
+    width: 250px;
+    margin-top: 10px;
+    color: white;
+    background-color: #ff4f81;
+    display: block;
+    padding: 10px;
+
+}
+
+.uslugiAllBoxCol {
+    display: flex;
+    gap: 15px;
+}
+
+.uslugiAllBox .uslugiAllBoxCol_1 {
+    width: 50%;
+}
+
+.uslugiAllBox .uslugiAllBoxCol_2 {
+    width: 50%;
+
+}
+
+.uslugiAllBox .uslugiAllBoxCol_1 img {
+    width: 100%;
+}
+
 
 /* ****************************************************** footer ************************************************** */
 footer {
@@ -1442,7 +1490,7 @@ footer {
         width: 370px;
     }
 
-    .box1 a {
+    .box1 {
         height: 335px;
 
     }
@@ -1631,6 +1679,10 @@ footer {
     .infoBox {
         width: 96%;
     }
+    /*** trans ***/
+    .uslugiAllBox{
+        width: 90%;
+    }
 
     /*** footer ***/
     footer {
@@ -1757,7 +1809,7 @@ footer {
         width: 250px;
     }
 
-    .box1 a {
+    .box1 {
         height: 250px;
 
     }
@@ -1940,6 +1992,10 @@ footer {
     .cartBox p {
         font-size: 15px;
     }
+    /*** trans ***/
+    .uslugiAllBox .uslugiAllBoxCol_2 p{
+        font-size: 18px;
+    }
 
     /*** footer ***/
     .tel7 h2 {
@@ -2084,7 +2140,17 @@ footer {
     .swiper-slide p {
         font-size: 3vw;
     }
+    /***  vse vidi ***/
+    .btnBox .btn1{
+        font-size: 18px;
+        padding: 10px;
+    }
 
+    /***  uslugi ***/
+    .btnBox .btn2{
+        font-size: 18px;
+        padding: 10px;
+    }
     /***  Box ***/
     .box {
         width: 250px;
@@ -2201,7 +2267,8 @@ footer {
     .infoBox {
         width: 90%;
     }
-    .infoBox h1{
+
+    .infoBox h1 {
         text-align: center;
     }
 
@@ -2217,6 +2284,23 @@ footer {
     .infoBox .col_2 {
         width: 100%;
 
+    }
+    /*** trans ****/
+    .uslugiAllBox {
+        width: 90%;
+    }
+    .uslugiAllBox .uslugiAllBoxCol{
+        flex-wrap: wrap;
+    }
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_1{
+        width: 100%;
+    }
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2{
+        width: 100%;
+    }
+
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2 p{
+        font-size: 18px;
     }
 
     /*** footer ***/
@@ -2454,6 +2538,7 @@ footer {
     /***  Uslugi  ***/
     .box1 {
         width: 90%;
+        height: 230px;
         text-align: center;
         display: flex;
         flex-wrap: wrap;
@@ -2461,12 +2546,9 @@ footer {
         align-content: center;
         gap: 10px;
     }
-
-    .box1 a {
-        height: 230px;
-
+    .box1 h4 {
+        width: 100%;
     }
-
     .box1 p {
         margin-top: 0px;
     }
@@ -2608,6 +2690,18 @@ footer {
 
     .infoBox .col_2 .map {
         height: 300px;
+    }
+    /*** trans ***/
+    .uslugiAllBox h1 {
+        font-size: 25px;
+    }
+
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2 p {
+        font-size: 15px;
+    }
+
+    .uslugiAllBox .uslugiAllBoxBTN a {
+        width: 100%;
     }
 
     /***  footer ***/
