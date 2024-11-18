@@ -11,6 +11,10 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+a {
+    cursor: pointer;
+}
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -808,6 +812,7 @@ button {
     border: 2px solid #ff4f81;
     border-radius: 10px;
     margin-top: 20px;
+    cursor: pointer;
 }
 
 .btn3:hover {
@@ -1044,6 +1049,7 @@ button {
 /* ****************************************************** about ************************************************** */
 .about {
     padding: 50px 0px;
+    display: none;
 }
 
 .aboutBox {
@@ -1059,6 +1065,142 @@ button {
 .aboutBox p {
     font-size: 20px;
 }
+
+/* ****************************************************** uslugi ************************************************** */
+.uslugi {
+    padding: 50px 0px;
+    display: none;
+}
+
+.uslugiBox {
+    width: 80%;
+    margin: auto;
+}
+
+.uslugiBox h1 {
+    font-size: 40px;
+    margin: 30px;
+}
+
+.uslugiBox h2 {
+    margin-top: 50px;
+}
+
+.uslugiBox p {
+    font-size: 20px;
+}
+
+.uslugiBox .uslugiBTN {
+    margin-top: 30px;
+}
+
+.uslugiBox .uslugiBTN a {
+    text-decoration: none;
+    width: 250px;
+    margin-top: 10px;
+    color: white;
+    background-color: #ff4f81;
+    display: block;
+    padding: 10px;
+
+}
+
+/* ****************************************************** perevoz ************************************************** */
+.perevoz {
+    padding: 50px 0px;
+    display: none;
+}
+
+.perevozBox {
+    width: 80%;
+    margin: auto;
+}
+
+.perevozBox h1 {
+    font-size: 40px;
+    margin: 30px;
+}
+
+.perevozBox h2 {
+    margin-top: 50px;
+}
+
+.perevozBox p {
+    font-size: 20px;
+}
+
+.perevozBox a {
+    text-decoration: none;
+    /* width: 130px; */
+    margin-top: 10px;
+    color: white;
+    background-color: #ff4f81;
+    display: inline-block;
+    padding: 10px 20px;
+
+}
+
+/* ****************************************************** info ************************************************** */
+.info {
+    padding: 50px 0px;
+    display: none;
+}
+
+.infoBox {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.infoBox h1 {
+    font-size: 40px;
+    margin: 30px;
+    width: 100%;
+}
+
+.infoBox p {
+    font-size: 20px;
+}
+
+.infoBox .col_1 {
+    width: 35%;
+}
+
+.infoBox .col_1 p {
+    margin-top: 20px;
+}
+
+.infoBox .col_1 h3 {
+    margin-top: 10px;
+}
+
+.infoBox .col_1 h3 a {
+    text-decoration: none;
+    color: black;
+}
+
+.infoBox .col_1 h3 a:hover {
+    color: #ff4f81;
+}
+
+.infoBox .col_1 i {
+    font-size: 40px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.infoBox .col_2 {
+    width: 60%;
+
+}
+
+.info .infoMap {
+    width: 100%;
+    height: 500px;
+}
+
 
 /* ****************************************************** footer ************************************************** */
 footer {
@@ -1382,6 +1524,20 @@ footer {
         font-size: 18px;
     }
 
+    /*** info ***/
+    .infoBox {
+        gap: 10px;
+    }
+
+    .infoBox .col_1 {
+        width: 40%;
+    }
+
+    .infoBox .col_2 {
+        width: 58%;
+
+    }
+
     /*** footer ***/
     footer {
         gap: 60px;
@@ -1469,6 +1625,11 @@ footer {
 
     .content6 .logoBox {
         width: 238px;
+    }
+
+    /*** info ***/
+    .infoBox {
+        width: 96%;
     }
 
     /*** footer ***/
@@ -2018,6 +2179,46 @@ footer {
         font-size: 20px;
     }
 
+    /*** uslugiBox ****/
+    .uslugiBox {
+        width: 90%;
+    }
+
+    .uslugiBox p {
+        font-size: 20px;
+    }
+
+    /*** perevoz ****/
+    .perevozBox {
+        width: 90%;
+    }
+
+    .perevozBox p {
+        font-size: 20px;
+    }
+
+    /*** info ****/
+    .infoBox {
+        width: 90%;
+    }
+    .infoBox h1{
+        text-align: center;
+    }
+
+    .infoBox p {
+        font-size: 20px;
+    }
+
+    .infoBox .col_1 {
+        text-align: center;
+        width: 100%;
+    }
+
+    .infoBox .col_2 {
+        width: 100%;
+
+    }
+
     /*** footer ***/
     footer {
         gap: 20px;
@@ -2367,6 +2568,46 @@ footer {
 
     .aboutBox p {
         font-size: 18px;
+    }
+
+    /*** uslugiBox ***/
+    .uslugiBox h1 {
+        font-size: 30px;
+    }
+
+    .uslugiBox p {
+        font-size: 18px;
+    }
+
+    .uslugiBox .uslugiBTN a {
+        width: 100%;
+    }
+
+    /*** perevoz ***/
+    .perevozBox h1 {
+        font-size: 30px;
+    }
+
+    .perevozBox p {
+        font-size: 18px;
+    }
+
+    .perevozBox a {
+        width: 100%;
+        text-align: center;
+    }
+
+    /*** info ***/
+    .infoBox h1 {
+        font-size: 30px;
+    }
+
+    .infoBox p {
+        font-size: 18px;
+    }
+
+    .infoBox .col_2 .map {
+        height: 300px;
     }
 
     /***  footer ***/
