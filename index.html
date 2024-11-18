@@ -167,36 +167,34 @@
         <div class="menyu">
             <ul>
                 <li><a class="lang3" id="lang3" href="index.html" style="color: #ff4f81;">Главная</a></li>
-                <li onclick="about()"><a class="lang4" id="lang4">О компании</a></li>
-                <li class="dropMenyu" onclick="uslugi()"><a class="lang5" id="lang5">Услуги</a>
-                    <div class="downMenyu">
-                        <a class="lang6" onclick="trans()">Транспортные услуги</a>
-                        <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
-                        <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
-                        <a class="lang9" onclick="straxovka()">Страхование грузов</a>
-                        <a class="lang10" onclick="sklad()">Хранение грузов</a>
-                        <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
-                    </div>
-                </li>
-                <li class="dropMenyu2" onclick="perevoz()"><a class="lang12" id="lang12">Грузоперевозки</a>
-                    <div class="downMenyu2">
-                        <a class="lang13">Автомобильные перевозки</a>
-                        <a class="lang14">Железнодорожные перевозки</a>
-                        <a class="lang15">Авиаперевозки</a>
-                        <a href="pages/kruiz.html" id="lang16">Морские перевозки</a>
-                        <a href="pages/container.html" id="lang17">Контейнерные перевозки</a>
-                    </div>
-                </li>
-                <li onclick="info()"><a class="lang18" id="lang18">Контакты</a></li>
+                <li><a class="lang4" id="lang4" onclick="about()">О компании</a></li>
+                <li><a class="lang5" id="lang5" onclick="uslugi()">Услуги</a><i onclick="drop1()" class="fa-solid fa-circle-chevron-down"></i></li>
+                <li><a class="lang12" id="lang12" onclick="perevoz()">Грузоперевозки</a><i onclick="drop2()" class="fa-solid fa-circle-chevron-down"></i></li>
+                <li><a class="lang18" id="lang18" onclick="info()">Контакты</a></li>
             </ul>
+            <div class="downMenyu">
+                <a class="lang6" onclick="trans()">Транспортные услуги</a>
+                <a class="lang7" onclick="tamojni()">Таможенное оформление</a>
+                <a class="lang8" onclick="marshrut()">Согласование маршрута</a>
+                <a class="lang9" onclick="straxovka()">Страхование грузов</a>
+                <a class="lang10" onclick="sklad()">Хранение грузов</a>
+                <a class="lang11" onclick="upakovka()">Упаковка грузов</a>
+            </div>
+            <div class="downMenyu2">
+                <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                <a onclick="container()" class="lang17">Контейнерные перевозки</a>
+            </div>
         </div>
         <div id="mySidenav" class="sidenav">
             <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
             <a class="lang3" href="index.html">Главная</a>
-            <a class="lang4" href="pages/about.html">О компании</a>
-            <a class="lang5" href="pages/uslugi.html">Услуги</a>
-            <a class="lang12" href="pages/perevozki.html">Грузоперевозки</a>
-            <a class="lang18" href="pages/contact.html">Контакты</a>
+            <a class="lang4" onclick="about()">О компании</a>
+            <a class="lang5" onclick="uslugi()">Услуги</a>
+            <a class="lang12" onclick="perevoz()">Грузоперевозки</a>
+            <a class="lang18" onclick="info()">Контакты</a>
             <button onclick="formSentBTN()" class="formSentLeftBTN"><i class="fa fa-phone" aria-hidden="true"></i>
                 Заказать звонок</button>
             <div class="leftContact">
@@ -242,7 +240,7 @@
             <div class="contBox">
                 <div class="box lang13" style="background-image: url(img/box_1.jpg);">Автомобильные перевозки</div>
                 <div class="box lang15" style="background-image: url(img/box_2.jpg);">Авиаперевозки</div>
-                <div id="lang28" class="box" style="background-image: url(img/box_3.jpg);">Морские перевозки</div>
+                <div class="box lang16" style="background-image: url(img/box_3.jpg);">Морские перевозки</div>
                 <div class="box lang14" style="background-image: url(img/box_4.jpg);">Железнодорожные перевозки
                 </div>
                 <div id="lang30" class="box" style="background-image: url(img/box_5.jpg);">Сборные грузы</div>
@@ -794,7 +792,7 @@
                         быстрый и гибкий способ доставки по городу, региону или стране. Подходит для срочных и
                         регулярных поставок.
                     </p>
-                    <a class="lang50">Подробнее</a>
+                    <a onclick="avto()" class="lang50">Подробнее</a>
                 </div>
                 <div>
                     <h2 class="lang14">Железнодорожные перевозки</h2>
@@ -802,30 +800,30 @@
                         экономичное решение для крупных и тяжеловесных грузов на большие расстояния, с высокой степенью
                         надёжности.
                     </p>
-                    <a class="lang50">Подробнее</a>
+                    <a onclick="poiz()" class="lang50">Подробнее</a>
                 </div>
                 <div>
                     <h2 class="lang15">Авиаперевозки</h2>
                     <p id="lang139">
                         лучший выбор для срочных международных поставок, требующих минимального времени в пути.
                     </p>
-                    <a class="lang50">Подробнее</a>
+                    <a onclick="avia()" class="lang50">Подробнее</a>
                 </div>
                 <div>
-                    <h2 id="lang140">Морские перевозки</h2>
+                    <h2 class="lang16">Морские перевозки</h2>
                     <p id="lang141">
                         оптимальный вариант для межконтинентальных грузов, особенно больших партий и негабаритных
                         товаров.
                     </p>
-                    <a class="lang50">Подробнее</a>
+                    <a onclick="kruiz()" class="lang50">Подробнее</a>
                 </div>
                 <div>
-                    <h2 id="lang142">Контейнерные перевозки</h2>
+                    <h2 class="lang17">Контейнерные перевозки</h2>
                     <p id="lang143">
                         Каждый вид перевозки можно адаптировать под ваши потребности и особенности груза, обеспечивая
                         баланс между скоростью доставки и затратами.
                     </p>
-                    <a class="lang50">Подробнее</a>
+                    <a onclick="container()" class="lang50">Подробнее</a>
                 </div>
                 <br><br>
                 <p id="lang144">
@@ -1093,11 +1091,11 @@
                     </div>
                 </div>
                 <div class="uslugiAllBoxBTN">
-                    <a class="lang13">Автомобильные перевозки</a>
-                    <a class="lang14">Железнодорожные перевозки</a>
-                    <a class="lang15">Авиаперевозки</a>
-                    <a>Морские перевозки</a>
-                    <a>Контейнерные перевозки</a>
+                    <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                    <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                    <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                    <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                    <a onclick="container()" class="lang17">Контейнерные перевозки</a>
                 </div>
             </div>
         </div>
@@ -1127,11 +1125,11 @@
                     </div>
                 </div>
                 <div class="uslugiAllBoxBTN">
-                    <a class="lang13">Автомобильные перевозки</a>
-                    <a class="lang14">Железнодорожные перевозки</a>
-                    <a class="lang15">Авиаперевозки</a>
-                    <a>Морские перевозки</a>
-                    <a>Контейнерные перевозки</a>
+                    <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                    <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                    <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                    <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                    <a onclick="container()" class="lang17">Контейнерные перевозки</a>
                 </div>
             </div>
         </div>
@@ -1161,11 +1159,79 @@
                     </div>
                 </div>
                 <div class="uslugiAllBoxBTN">
-                    <a class="lang13">Автомобильные перевозки</a>
-                    <a class="lang14">Железнодорожные перевозки</a>
-                    <a class="lang15">Авиаперевозки</a>
-                    <a>Морские перевозки</a>
-                    <a>Контейнерные перевозки</a>
+                    <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                    <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                    <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                    <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                    <a onclick="container()" class="lang17">Контейнерные перевозки</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="kruiz">
+            <div class="uslugiAllBox">
+                <h1 class="lang16">Морские перевозки</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/kruiz2.jpg" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <h3 id="lang166">Ваш груз — покоряет океан</h3>
+                        <p id="lang167">
+                            Когда вашему грузу предстоит пройти через континенты, наши морские перевозки превращают путь
+                            в надёжное и размеренное путешествие. Здесь нет спешки, зато есть мощь океана и надёжность
+                            судов, способных перевозить крупные партии и негабаритные грузы. Мы берём на себя
+                            организацию каждого морского рейса — от погрузки на судно до контроля пути и разгрузки в
+                            пункте назначения.
+                        </p>
+                        <br>
+                        <p id="lang168">
+                            С нашими морскими перевозками ваш груз выходит в плавание, где каждый порт становится лишь
+                            остановкой на пути к цели. Это идеальное решение для долгих расстояний и крупных поставок,
+                            где важна не скорость, а уверенность в том, что ваш товар прибудет целым и сохранным, пройдя
+                            через океаны и моря.
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                    <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                    <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                    <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                    <a onclick="container()" class="lang17">Контейнерные перевозки</a>
+                </div>
+            </div>
+        </div>
+        <div class="uslugiAllDiv" id="container">
+            <div class="uslugiAllBox">
+                <h1 class="lang17">Контейнерные перевозки</h1>
+                <div class="uslugiAllBoxCol">
+                    <div class="uslugiAllBoxCol_1">
+                        <img src="img/container.png" alt="Error">
+                    </div>
+                    <div class="uslugiAllBoxCol_2">
+                        <h3 id="lang169">Уют и защита для вашего груза</h3>
+                        <p id="lang170">
+                            Представьте, что ваш груз отправляется в собственное надёжное «путешествие» — в защищённом
+                            контейнере, словно в прочном сейфе на колёсах или на палубе. Контейнерные перевозки — это,
+                            прежде всего, защита и универсальность: ваш товар упакован, укрыт и готов к любым испытаниям
+                            на пути, будь то море, железная дорога или автодорога.
+                        </p>
+                        <br>
+                        <p id="lang171">
+                            Каждый контейнер создан для того, чтобы ваш груз добрался до пункта назначения в идеальном
+                            состоянии. Благодаря стандартизированным размерам контейнеры легко перегружаются между
+                            видами транспорта, а ваш груз остаётся в безопасности и покое, независимо от расстояний и
+                            погодных условий. Контейнерные перевозки — это гарантированное спокойствие в каждом этапе,
+                            где ваш товар прибудет целым и готовым к новой точке назначения!
+                        </p>
+                    </div>
+                </div>
+                <div class="uslugiAllBoxBTN">
+                    <a onclick="avto()" class="lang13">Автомобильные перевозки</a>
+                    <a onclick="poiz()" class="lang14">Железнодорожные перевозки</a>
+                    <a onclick="avia()" class="lang15">Авиаперевозки</a>
+                    <a onclick="kruiz()" class="lang16">Морские перевозки</a>
+                    <a onclick="container()" class="lang17">Контейнерные перевозки</a>
                 </div>
             </div>
         </div>
@@ -1193,10 +1259,10 @@
             <div class="box7 a7">
                 <h1 id="lang98">Услуги</h1>
                 <a class="lang3" href="index.html"><span>Главная</span></a>
-                <a class="lang4" href="pages/about.html"><span>О компании</span></a>
-                <a class="lang5" href="pages/uslugi.html"><span>Услуги</span></a>
-                <a class="lang12" href="pages/perevozki.html"><span>Грузоперевозки</span></a>
-                <a class="lang18" href="pages/contact.html"><span>Контакты</span></a>
+                <a class="lang4" onclick="about()"><span>О компании</span></a>
+                <a class="lang5" onclick="uslugi()"><span>Услуги</span></a>
+                <a class="lang12" onclick="perevoz()"><span>Грузоперевозки</span></a>
+                <a class="lang18" onclick="info()"><span>Контакты</span></a>
             </div>
             <div class="box7 input7">
                 <h1 id="lang99">Получите бесплатную консультацию</h1>
@@ -1215,6 +1281,14 @@
             </div>
         </footer>
     </div>
+    <script>
+        function drop1(){
+            document.querySelector('.downMenyu').classList.toggle('show');
+        }
+        function drop2(){
+            document.querySelector('.downMenyu2').classList.toggle('show');
+        }
+    </script>
     <script>
         function openNav() {
             document.getElementById("mySidenav").style.width = "250px";

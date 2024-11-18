@@ -168,6 +168,11 @@ ul {
 ul li {
     font-size: 20px;
     cursor: pointer;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    gap: 5px;
 }
 
 ul li a {
@@ -183,6 +188,7 @@ ul li a:hover {
 
 .downMenyu {
     position: absolute;
+    right: 720px;
     z-index: 3;
     background-color: #ff4f81;
     display: none;
@@ -200,12 +206,9 @@ ul li a:hover {
     color: black;
 }
 
-.dropMenyu:hover .downMenyu {
-    display: block;
-}
-
 .downMenyu2 {
     position: absolute;
+    right: 290px;
     z-index: 3;
     background-color: #ff4f81;
     display: none;
@@ -223,7 +226,7 @@ ul li a:hover {
     color: black;
 }
 
-.dropMenyu2:hover .downMenyu2 {
+.show {
     display: block;
 }
 
@@ -426,6 +429,7 @@ ul li a:hover {
     border: 2px solid #ff4f81;
     font-size: 25px;
 }
+
 .btn1:hover {
     background-color: #ff4f81;
     color: white;
@@ -472,7 +476,7 @@ button {
     color: #ff4f81;
 }
 
-.box1{
+.box1 {
     height: 330px;
     border-radius: 20px;
     padding: 20px 10px;
@@ -1194,10 +1198,11 @@ button {
 }
 
 /* ****************************************************** uslugiAllBox ************************************************** */
-.uslugiAllDiv{
+.uslugiAllDiv {
     padding: 50px 0px;
-    /* display: none;    */
+    display: none;
 }
+
 .uslugiAllBox {
     width: 80%;
     margin: auto;
@@ -1377,6 +1382,15 @@ footer {
         width: 70%;
         height: 1000px;
     }
+
+    /*** menyu ***/
+    .downMenyu {
+        right: 1050px;
+    }
+
+    .downMenyu2 {
+        right: 500px;
+    }
 }
 
 
@@ -1393,6 +1407,15 @@ footer {
 
 /* Televizor (Mini) */
 @media screen and (max-width: 2050px) {
+
+    /*** menyu ***/
+    .downMenyu {
+        right: 800px;
+    }
+
+    .downMenyu2 {
+        right: 350px;
+    }
 
     /*** Carousel ***/
     .swiper {
@@ -1465,6 +1488,13 @@ footer {
     }
 
     /*** Menyu ***/
+    .downMenyu {
+        right: 500px;
+    }
+
+    .downMenyu2 {
+        right: 140px;
+    }
 
     /*** Carousel ***/
     .swiper {
@@ -1619,7 +1649,14 @@ footer {
 
 /* NoutBook (L mini) */
 @media screen and (max-width: 1235px) {
+    /*** Menyu ***/
+    .downMenyu {
+        right: 400px;
+    }
 
+    .downMenyu2 {
+        right: 80px;
+    }
     /***  Onas ***/
     .social {
         width: 250px;
@@ -1679,8 +1716,9 @@ footer {
     .infoBox {
         width: 96%;
     }
+
     /*** trans ***/
-    .uslugiAllBox{
+    .uslugiAllBox {
         width: 90%;
     }
 
@@ -1992,8 +2030,9 @@ footer {
     .cartBox p {
         font-size: 15px;
     }
+
     /*** trans ***/
-    .uslugiAllBox .uslugiAllBoxCol_2 p{
+    .uslugiAllBox .uslugiAllBoxCol_2 p {
         font-size: 18px;
     }
 
@@ -2131,7 +2170,14 @@ footer {
         font-size: 2.3vw;
         padding: 5px;
     }
+    /*** Menyu ***/
+    .downMenyu {
+        right: 250px;
+    }
 
+    .downMenyu2 {
+        right: 0px;
+    }
     /*** Carousel ***/
     .swiper {
         height: 500px;
@@ -2140,17 +2186,19 @@ footer {
     .swiper-slide p {
         font-size: 3vw;
     }
+
     /***  vse vidi ***/
-    .btnBox .btn1{
+    .btnBox .btn1 {
         font-size: 18px;
         padding: 10px;
     }
 
     /***  uslugi ***/
-    .btnBox .btn2{
+    .btnBox .btn2 {
         font-size: 18px;
         padding: 10px;
     }
+
     /***  Box ***/
     .box {
         width: 250px;
@@ -2285,21 +2333,25 @@ footer {
         width: 100%;
 
     }
+
     /*** trans ****/
     .uslugiAllBox {
         width: 90%;
     }
-    .uslugiAllBox .uslugiAllBoxCol{
+
+    .uslugiAllBox .uslugiAllBoxCol {
         flex-wrap: wrap;
     }
-    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_1{
-        width: 100%;
-    }
-    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2{
+
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_1 {
         width: 100%;
     }
 
-    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2 p{
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2 {
+        width: 100%;
+    }
+
+    .uslugiAllBox .uslugiAllBoxCol .uslugiAllBoxCol_2 p {
         font-size: 18px;
     }
 
@@ -2351,7 +2403,23 @@ footer {
 
 /* Table  (mini)*/
 @media screen and (max-width: 590px) {
-
+    /*** Menyu ****/
+    ul li {
+        font-size: 2.3vw;
+        padding: 5px;
+    }
+    /*** Menyu ***/
+    .downMenyu {
+        right: 195px;
+    }
+    .downMenyu a {
+        padding: 5px;
+        font-size: 13px;
+    }
+    .downMenyu2 a {
+        padding: 5px;
+        font-size: 13px;
+    }
     /***  Onas ***/
     .aykon {
         width: 60px;
@@ -2546,9 +2614,11 @@ footer {
         align-content: center;
         gap: 10px;
     }
+
     .box1 h4 {
         width: 100%;
     }
+
     .box1 p {
         margin-top: 0px;
     }
@@ -2691,6 +2761,7 @@ footer {
     .infoBox .col_2 .map {
         height: 300px;
     }
+
     /*** trans ***/
     .uslugiAllBox h1 {
         font-size: 25px;
